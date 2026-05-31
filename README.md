@@ -13,6 +13,15 @@ para [Claude Code](https://claude.com/claude-code), con tema **Tokyo Night** (tr
 
 ## 📸 Vista previa
 
+![Status line Tokyo Night para Claude Code](preview.png)
+
+Paleta (Tokyo Night): **Session** = rojo · **Weekly** = morado · **Context / Total** = cian ·
+**ruta** = blanco · **git** = verde · **modelo / thinking** = azul. Todo sobre fondo oscuro
+`#292E42` con flechas powerline de color.
+
+<details>
+<summary>Vista en texto (por si la imagen no carga)</summary>
+
 ```text
  Session: [█████░░░░░░░░░] 39.0%   Weekly: [██░░░░░░░░░░░] 10.0%   Context: [███░░░░░] 22k/200k (11%)
  2hr 27m                           2d 16hr 37m
@@ -20,9 +29,7 @@ para [Claude Code](https://claude.com/claude-code), con tema **Tokyo Night** (tr
  Model: Opus 4.8  Thinking: high    Total: 43.6k
 ```
 
-Paleta (Tokyo Night): **Session** = rojo · **Weekly** = morado · **Context / Total** = cian ·
-**ruta** = blanco · **git** = verde · **modelo / thinking** = azul. Todo sobre fondo oscuro
-`#292E42` con flechas powerline de color.
+</details>
 
 ## ✅ Requisitos
 
