@@ -1,0 +1,114 @@
+{
+  "version": 3,
+  "lines": [
+    [
+      {
+        "id": "session",
+        "type": "session-usage",
+        "color": "hex:F7768E",
+        "backgroundColor": "hex:292E42",
+        "metadata": {
+          "display": "progress-short"
+        }
+      },
+      {
+        "id": "weekly",
+        "type": "weekly-usage",
+        "color": "hex:BB9AF7",
+        "backgroundColor": "hex:292E42",
+        "metadata": {
+          "display": "progress-short"
+        }
+      },
+      {
+        "id": "ctxbar",
+        "type": "context-bar",
+        "color": "hex:7DCFFF",
+        "backgroundColor": "hex:292E42"
+      }
+    ],
+    [
+      {
+        "id": "sreset",
+        "type": "reset-timer",
+        "color": "hex:F7768E",
+        "backgroundColor": "hex:292E42",
+        "rawValue": true
+      },
+      {
+        "id": "wreset",
+        "type": "weekly-reset-timer",
+        "color": "hex:BB9AF7",
+        "backgroundColor": "hex:292E42",
+        "rawValue": true
+      }
+    ],
+    [
+      {
+        "id": "cwd",
+        "type": "current-working-dir",
+        "color": "hex:C0CAF5",
+        "backgroundColor": "hex:292E42",
+        "rawValue": true,
+        "metadata": {
+          "abbreviateHome": "true"
+        }
+      },
+      {
+        "id": "git",
+        "type": "git-branch",
+        "color": "hex:9ECE6A",
+        "backgroundColor": "hex:292E42"
+      }
+    ],
+    [
+      {
+        "id": "model",
+        "type": "model",
+        "color": "hex:7AA2F7",
+        "backgroundColor": "hex:292E42",
+        "merge": true
+      },
+      {
+        "id": "thinking",
+        "type": "thinking-effort",
+        "color": "hex:7AA2F7",
+        "backgroundColor": "hex:292E42"
+      },
+      {
+        "id": "tokens",
+        "type": "tokens-total",
+        "color": "hex:7DCFFF",
+        "backgroundColor": "hex:292E42"
+      }
+    ]
+  ],
+  "flexMode": "full-minus-40",
+  "compactThreshold": 60,
+  "colorLevel": 3,
+  "inheritSeparatorColors": false,
+  "globalBold": false,
+  "minimalistMode": false,
+  "powerline": {
+    "enabled": true,
+    "separators": [
+      ""
+    ],
+    "separatorInvertBackground": [
+      false
+    ],
+    "startCaps": [
+      "",
+      "",
+      "",
+      ""
+    ],
+    "endCaps": [
+      ""
+    ],
+    "autoAlign": true,
+    "continueThemeAcrossLines": false,
+    "theme": "custom"
+  },
+  "defaultPadding": " "
+}
