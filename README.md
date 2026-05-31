@@ -63,8 +63,8 @@ Documentación oficial: <https://github.com/sirmalloc/ccstatusline>.
 Cloná el repo y aplicá el `settings.json`:
 
 ```bash
-git clone https://github.com/<TU-USUARIO>/<TU-REPO>.git
-cd <TU-REPO>
+git clone https://github.com/Alequip/ccstatusline-tokyonight.git
+cd ccstatusline-tokyonight
 ```
 
 **Windows (PowerShell):**
